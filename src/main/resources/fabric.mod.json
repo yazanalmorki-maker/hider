@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "hider",
+  "version": "1.0.0",
+  "name": "Hider",
+  "description": "Press H to hide other mods' HUD overlays.",
+  "environment": "client",
+  "entrypoints": { "client": ["hider.Hider"] },
+  "mixins": ["hider.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
